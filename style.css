@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  background: #0b6623;
+  font-family: "Microsoft JhengHei", sans-serif;
+  color: white;
+  text-align: center;
+}
+
+#game {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 42px;
+  color: gold;
+}
+
+#record {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+#result {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 15px 0;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.hidden {
+  display: none;
+}
+
+.section {
+  margin: 15px 0;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.cards img {
+  width: 90px;
+  height: 130px;
+  animation: deal 0.3s ease-out;
+}
+
+#info {
+  font-size: 24px;
+  color: yellow;
+  margin: 15px;
+}
+
+.buttons button {
+  font-size: 22px;
+  padding: 10px 20px;
+  margin: 5px;
+}
+
+hr {
+  border: 2px solid #145a32;
+  margin: 20px 0;
+}
+
+@keyframes deal {
+  from { transform: translateY(-20px); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
