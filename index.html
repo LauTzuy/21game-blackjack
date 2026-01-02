@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>21 點（Blackjack）</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="game">
+  <h1>21 點（Blackjack）</h1>
+
+  <div id="record">戰績：0 勝 0 負</div>
+
+  <div id="result" class="hidden"></div>
+
+  <div class="section">
+    <div id="dealer-point">莊家點數：？</div>
+    <div id="dealer-cards" class="cards"></div>
+  </div>
+
+  <hr />
+
+  <div class="section">
+    <div id="player-point">玩家點數：0</div>
+    <div id="player-cards" class="cards"></div>
+  </div>
+
+  <div id="info">請點擊「派牌」</div>
+
+  <div class="buttons">
+    <button id="deal">派牌</button>
+    <button id="hit" disabled>要牌</button>
+    <button id="stand" disabled>停牌</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
